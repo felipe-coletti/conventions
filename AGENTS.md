@@ -1,1 +1,1 @@
-Siga os templates encontrados no diretórios `templates`.
+Follow the templates found in the `templates` directories.
