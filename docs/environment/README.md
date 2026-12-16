@@ -4,7 +4,7 @@ Every project that reads environment variables ships a `.env.example` at its roo
 
 ## Rules
 
-- Variable names are `SCREAMING_SNAKE_CASE`, prefixed by the group they belong to (`APP_`, `DB_`, ...).
+- Variable names are `SCREAMING_SNAKE_CASE`, prefixed by the group they belong to (`APP_`, `DB_`, `API_` ...).
 - No spaces around `=`: `APP_PORT=8080`, never `APP_PORT = 8080`.
 - Variables are grouped under a `# Group` comment, with a blank line between groups.
 - Safe defaults (host, port, environment) are filled in.
@@ -13,7 +13,7 @@ Every project that reads environment variables ships a `.env.example` at its roo
 
 ## Template
 
-Copy [`templates/.env.example`](../templates/.env.example):
+Copy [`templates/.env.example`](./templates/.env.example):
 
 ```dotenv
 # Application

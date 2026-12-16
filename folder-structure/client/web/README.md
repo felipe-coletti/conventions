@@ -1,4 +1,4 @@
-# Folder Structure
+# Web Client Folder Structure
 
 ## Basic
 
