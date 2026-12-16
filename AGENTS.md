@@ -1,0 +1,1 @@
+Siga os templates encontrados no diretórios `templates`.

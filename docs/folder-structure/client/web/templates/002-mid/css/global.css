@@ -1,0 +1,35 @@
+:root {
+	--color-accent: #0072e3;
+	--color-background: #f9f9f9;
+	--color-border: #ccc;
+	--color-surface: #fff;
+	--color-text-primary: #000;
+	--color-text-secondary: #585858;
+}
+
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	font-family: sans-serif;
+}
+
+#main {
+	align-items: center;
+	display: flex;
+	flex-direction: column;
+	gap: 1.5rem;
+	justify-content: center;
+	min-height: 100vh;
+	padding: 1.5rem;
+}
+
+.primary-title {
+	color: var(--color-text-primary);
+	font-size: 1.5rem;
+}
+
+.button-area {
+	display: flex;
+	gap: 0.5rem;
+}
