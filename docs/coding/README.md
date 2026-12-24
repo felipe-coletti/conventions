@@ -2,6 +2,15 @@
 
 Rules I follow when writing code, in any language. Each rule says why, and where it comes from: [clean code](#sources), [clean architecture](#sources), the philosophies of [Unix, Python and Go](#sources), and [poka-yoke](#sources). Rules of a single language belong to that language's project.
 
+## Judged by its results
+
+- Code is written for humans and machines: people must be able to read it, and tools must be able to check it.
+- The method must be legal and ethical: licenses respected, no code taken where it may not be. Within that, it doesn't matter whether the author is of flesh and blood or of metal and silicon.
+- Past the method, what matters is the quality of the result.
+
+**Why:** a legal, ethical method is as good as any other. What the code is worth is in what it does.
+**From:** my own practice.
+
 ## Make the wrong thing impossible
 
 - Invalid states can't be represented: a type, an enum or a constructor rules them out.
