@@ -20,7 +20,7 @@ Read only what the task needs:
 - **READMEs:** explain decisions and why they were made. Lists that change with the code (routes, endpoints, variables, file trees) stay in the code; the README points to where they are.
 - **Docs move with the code:** a change to behavior updates its comments, messages and docs in the same commit.
 - **Commits:** one concern per commit. Messages describe what the code does in the vocabulary of its domain, never as plain statements about people or the world.
-- **Validation:** check with the real tools (compiler, tests, linters, CI), not by reading. Tests are deterministic: a seed, a fixed clock or an input file, never the current time or the network.
+- **Validation:** check with the real tools (compiler, tests, linters, CI), not by reading. Tests are deterministic: a seed, a fixed clock or an input file, never the current time or the network, unless the network is what is being tested; then test against the real source.
 - **Honest boundaries:** never claim more than the code guarantees, in docs or messages. Say what was not checked.
 - **Files:** end every text file with a newline. Never commit `.env` or other secrets.
 

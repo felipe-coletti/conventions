@@ -70,6 +70,7 @@ Rules I follow when writing code, in any language. Each rule says why, and where
 - The same input gives the same output.
 - Randomness comes from a seed. The clock and the network come in as parameters.
 - Tests are deterministic too: a test that fails sometimes is a bug.
+- The exception is a test of the network itself: what talks to a real source is best tested against that source. Keep these tests apart, so a failure in them points at the network and not at the code.
 
 **Why:** what can be reproduced can be checked, tested and debugged.
 **From:** my own practice, along with poka-yoke.
