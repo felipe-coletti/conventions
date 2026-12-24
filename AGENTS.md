@@ -16,7 +16,7 @@ Read only what the task needs:
 
 - **Choices are not mistakes.** Before "fixing" something that looks inconsistent across projects, check this file and the project's. If neither says, ask.
 - **Language:** each repository picks its own language for its documentation; don't translate a repository to match another.
-- **Clone instructions:** READMEs write `git clone <repository-url>`, never a fixed address, so they hold for forks and mirrors. Koji is the exception.
+- **Clone instructions:** projects meant as a foundation for others to build on, such as a programming language, a design system or an operating system, write their real address, so readers reach the official source. Tools and experiments write `git clone <repository-url>`, so the README holds for forks and mirrors.
 - **READMEs:** explain decisions and why they were made. Lists that change with the code (routes, endpoints, variables, file trees) stay in the code; the README points to where they are.
 - **Docs move with the code:** a change to behavior updates its comments, messages and docs in the same commit.
 - **Commits:** one concern per commit. Messages describe what the code does in the vocabulary of its domain, never as plain statements about people or the world.
