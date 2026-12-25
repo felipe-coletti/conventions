@@ -2,6 +2,9 @@
 
 Commits follow [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/).
 
+- Messages are in English, whatever the language of the repository or of the conversation.
+- One line is enough. Use a body only for what the line cannot say, such as a breaking change.
+
 ## Format
 
 ```
