@@ -34,6 +34,7 @@ Rules I follow when writing code, in any language. Each rule says why, and where
 
 - Dependencies come in as parameters, not from globals or hidden state.
 - Errors are handled where they happen, or passed on visibly. Errors never pass silently.
+- On the web, an invalid value, such as an unknown attribute option, falls back to its default without a console message, so the page keeps working and the console stays clean. A real failure, such as a request that fails, is shown in the interface.
 - No magic: what a piece of code does can be read from the code.
 
 **Why:** what is hidden is forgotten, and what is forgotten breaks.
