@@ -1,12 +1,14 @@
 # Conventions
 
-A centralized collection of development conventions, configuration standards and practices I follow across my personal projects.
+A centralized collection of development conventions, configuration standards and practices for software projects.
+
+Fork it and adapt it to your needs: the rules say why they exist, so it is clear which ones fit your projects and which to change.
 
 ## Contents
 
 | Topic                                     | Description                                       |
 | ----------------------------------------- | ------------------------------------------------- |
-| [Coding](docs/coding)                     | Rules I follow when writing code                  |
+| [Coding](docs/coding)                     | Rules for writing code                            |
 | [Commits](docs/commits)                   | Commit message format (Conventional Commits)      |
 | [Environment](docs/environment)           | Environment variables and the `.env.example` file |
 | [Folder Structure](docs/folder-structure) | Folder and file layout                            |
