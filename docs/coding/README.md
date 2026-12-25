@@ -62,7 +62,7 @@ Rules I follow when writing code, in any language. Each rule says why, and where
 - Prefer the standard library, then my own code, then a dependency.
 - If you want something done well, do it yourself: a small part written for the project beats a large library used for one function.
 - A dependency that stays must be verifiable: it brings no dependencies of its own, it is pinned to an exact version and hash, it is small enough to read, and the commit that added it says why.
-- A project may itself be a package or a library. Being one is not a dependency: the rules above apply to what it uses, not to how it is distributed. They matter even more then, since every dependency of a package goes into the code of whoever uses it. And the fewer dependencies it has, the fewer it brings into the code of whoever uses it.
+- A project may itself be a package or a library. Being one is not a dependency: the rules above apply to what it uses, not to how it is distributed. They matter even more then, since every dependency of a package goes into the code of whoever uses it.
 
 **Why:** every dependency is code I didn't write and must still trust. Fewer of them means less to trust, and nothing that breaks or disappears on its own.
 **From:** my own practice; Go's "a little copying is better than a little dependency".
