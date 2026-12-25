@@ -24,5 +24,6 @@ Read only what the task needs:
 - **Validation:** check with the real tools (compiler, tests, linters, CI), not by reading. Tests are deterministic: a seed, a fixed clock or an input file, never the current time. What talks to the network may be tested against a simulation or against the real source; keep tests that reach the real source apart.
 - **Honest boundaries:** never claim more than the code guarantees, in docs or messages. Say what was not checked.
 - **Files:** end every text file with a newline. Never commit `.env` or other secrets.
+- **Pull requests**: agents never open, close, approve or merge a pull request. They push to a branch and say it is ready for review.
 
 Keep this file short and stable: no `file:line` references, no lists that go out of date.
