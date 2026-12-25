@@ -1,6 +1,6 @@
 # Coding
 
-Rules I follow when writing code, in any language. Each rule says why, and where it comes from: [clean code](#sources), [clean architecture](#sources), the philosophies of [Unix, Python and Go](#sources), and [poka-yoke](#sources). Rules of a single language belong to that language's project.
+Rules for writing code, in any language. Each rule says why, and where it comes from: [clean code](#sources), [clean architecture](#sources), the philosophies of [Unix, Python and Go](#sources), and [poka-yoke](#sources). Rules of a single language belong to that language's project.
 
 ## Judged by its results
 
@@ -9,7 +9,7 @@ Rules I follow when writing code, in any language. Each rule says why, and where
 - Past the method, what matters is the quality of the result.
 
 **Why:** a legal, ethical method is as good as any other. What the code is worth is in what it does.
-**From:** my own practice.
+**From:** the author's practice.
 
 ## Make the wrong thing impossible
 
@@ -59,13 +59,13 @@ Rules I follow when writing code, in any language. Each rule says why, and where
 
 ## Minimal, verifiable dependencies
 
-- Prefer the standard library, then my own code, then a dependency.
+- Prefer the standard library, then the project's own code, then a dependency.
 - If you want something done well, do it yourself: a small part written for the project beats a large library used for one function.
 - A dependency that stays must be verifiable: it brings no dependencies of its own, it is pinned to an exact version and hash, it is small enough to read, and the commit that added it says why.
 - A project may itself be a package or a library. Being one is not a dependency: the rules above apply to what it uses, not to how it is distributed. They matter even more then, since every dependency of a package goes into the code of whoever uses it.
 
-**Why:** every dependency is code I didn't write and must still trust. Fewer of them means less to trust, and nothing that breaks or disappears on its own.
-**From:** my own practice; Go's "a little copying is better than a little dependency".
+**Why:** every dependency is code written elsewhere that must still be trusted. Fewer of them means less to trust, and nothing that breaks or disappears on its own.
+**From:** the author's practice; Go's "a little copying is better than a little dependency".
 
 ## Deterministic behavior
 
@@ -75,12 +75,12 @@ Rules I follow when writing code, in any language. Each rule says why, and where
 - What talks to the network can be tested against a simulation or offline, which keeps the test deterministic, or against the real source, which is less deterministic but can give more reliable data. Either is fine. Keep tests that reach the real source apart, so a failure in them points at the network and not at the code.
 
 **Why:** what can be reproduced can be checked, tested and debugged.
-**From:** my own practice, along with poka-yoke.
+**From:** the author's practice, along with poka-yoke.
 
 ## Names
 
 - Names reveal intent: no abbreviations and no type prefixes.
-- One word per concept, across the whole project. This holds for my own code: names from external standards keep their own, so a component may take `to` while the HTML inside it uses `href`.
+- One word per concept, across the whole project. This holds for the project's own code: names from external standards keep their own, so a component may take `to` while the HTML inside it uses `href`.
 - Cases:
   - Variables and functions: `camelCase`.
   - Types: `PascalCase`.
@@ -93,10 +93,11 @@ Rules I follow when writing code, in any language. Each rule says why, and where
 
 ## Comments
 
-- Comments say why, not what: a reason, a trade-off or a constraint the code can't show.
+- Code explains itself as much as it can, sometimes to the point of needing no comments.
+- Comments document the code briefly, in place, without an external file: a reason, a trade-off or a constraint the code can't show.
 - Public functions document what they do and what they expect.
 
-**Why:** the code already says what it does. Only a comment can say why it does it that way.
+**Why:** documentation next to the code is read and updated with it. What the code can say, it says itself.
 **From:** the Zen of Python, Go.
 
 ## Sources

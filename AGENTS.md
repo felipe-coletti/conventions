@@ -1,6 +1,6 @@
 # Conventions
 
-General conventions for all my projects. A project may add its own `AGENTS.md` for what is specific to it; where the two disagree, the project's wins.
+General conventions for the projects that follow this repository. A project may add its own `AGENTS.md` for what is specific to it; where the two disagree, the project's wins.
 
 ## Route
 
