@@ -84,7 +84,7 @@ Rules I follow when writing code, in any language. Each rule says why, and where
 - Cases:
   - Variables and functions: `camelCase`.
   - Types: `PascalCase`.
-  - Folders and documents: kebab-case. A folder that is a module of its language, such as a Python package, follows the language.
+  - Folders and documents: `kebab-case`. A folder that is a module of its language, such as a Python package, follows the language.
   - Source files: their language's convention. On the web, a component's file takes the name of its element: `<example-post-card>` lives in `example-post-card.js`.
 - Where a language has its own convention for code, such as Python's `snake_case`, it wins.
 
