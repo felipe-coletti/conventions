@@ -79,8 +79,14 @@ Rules I follow when writing code, in any language. Each rule says why, and where
 
 - Names reveal intent: no abbreviations and no type prefixes.
 - One word per concept, across the whole project.
+- Cases:
+  - Variables and functions: `camelCase`.
+  - Types: `PascalCase`.
+  - Folders and documents: `kebab-case`.
+  - Source files: their language's convention. On the web, a component's file takes the name of its element.
+- Where a language has its own convention for code, such as Python's `snake_case`, it wins.
 
-**Why:** a good name is documentation that never goes out of date.
+**Why:** a good name is documentation that never goes out of date, and a consistent case tells what kind of thing a name is before reading it.
 **From:** clean code.
 
 ## Comments

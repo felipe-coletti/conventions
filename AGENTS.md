@@ -19,6 +19,7 @@ Read only what the task needs:
 - **Clone instructions:** projects meant as a foundation for others to build on, such as a programming language, a design system or an operating system, write their real address, so readers reach the official source. Tools and experiments write `git clone <repository-url>`, so the README holds for forks and mirrors.
 - **READMEs:** explain decisions and why they were made. Lists that change with the code (routes, endpoints, variables, file trees) stay in the code; the README points to where they are.
 - **Docs move with the code:** a change to behavior updates its comments, messages and docs in the same commit.
+- **Names:** `camelCase` for variables and functions, `PascalCase` for types, `kebab-case` for folders and documents; source files follow their language, and a web component's file takes its element's name. A language's own convention for code wins.
 - **Commits:** one concern per commit. Messages describe what the code does in the vocabulary of its domain, never as plain statements about people or the world.
 - **Validation:** check with the real tools (compiler, tests, linters, CI), not by reading. Tests are deterministic: a seed, a fixed clock or an input file, never the current time. What talks to the network may be tested against a simulation or against the real source; keep tests that reach the real source apart.
 - **Honest boundaries:** never claim more than the code guarantees, in docs or messages. Say what was not checked.
