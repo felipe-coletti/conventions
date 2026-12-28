@@ -91,6 +91,27 @@ Rules for writing code, in any language. Each rule says why, and where it comes 
 **Why:** a good name is documentation that never goes out of date, and a consistent case tells what kind of thing a name is before reading it.
 **From:** clean code.
 
+## Attribute order
+
+Form fields (`input`, `select`, `textarea`, `button`) list their attributes from what the field is to what it demands:
+
+1. `type`
+2. `id`, `class`
+3. `name`
+4. `value`, `placeholder`
+5. `autocomplete`, `accept`, `inputmode`
+6. `min`, `max`, `minlength`, `maxlength`, `step`, `pattern`
+7. `aria-*`, `data-*`
+8. `checked`, `disabled`, `autofocus`
+9. `required`
+
+```html
+<input type="email" id="email-input" class="input" name="email" autocomplete="email" required>
+```
+
+**Why:** the type comes first so a field is identified before it is configured, and a fixed order shows a missing attribute at a glance, such as a `name` without which the field is left out of the form's data.
+**From:** the projects' own practice; the Code Guide by Mark Otto also fixes an order, starting from `class`.
+
 ## Comments
 
 - Code explains itself as much as it can, sometimes to the point of needing no comments.
@@ -107,3 +128,4 @@ Rules for writing code, in any language. Each rule says why, and where it comes 
 - Tim Peters, *The Zen of Python* (PEP 20).
 - Rob Pike, *Go Proverbs* (2015).
 - Shigeo Shingo, poka-yoke, from the Toyota Production System.
+- Mark Otto, *Code Guide* (codeguide.co), on the order of HTML attributes.
