@@ -67,6 +67,15 @@ Rules for writing code, in any language. Each rule says why, and where it comes 
 **Why:** every dependency is code written elsewhere that must still be trusted. Fewer of them means less to trust, and nothing that breaks or disappears on its own.
 **From:** the author's practice; Go's "a little copying is better than a little dependency".
 
+## One implementation per purpose
+
+- A project does each thing in one place. Two functions that do the same thing don't live side by side, whether both are the project's own or one comes from a dependency.
+- When the project's own code and a dependency overlap, one of them goes: the project keeps its own and drops the dependency, or keeps the dependency and deletes its own.
+- Copying code from a dependency into the project follows the same rule: once it is copied, it is the project's own, and the dependency goes.
+
+**Why:** two ways of doing the same thing drift apart. A fix reaches one and not the other, and whoever reads the code must find out which one is used where, and why.
+**From:** the author's practice; "don't repeat yourself", from *The Pragmatic Programmer*; the Zen of Python's "there should be one obvious way to do it".
+
 ## Deterministic behavior
 
 - The same input gives the same output.
