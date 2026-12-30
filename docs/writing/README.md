@@ -10,7 +10,7 @@ Rules for the prose in documentation, READMEs, comments and messages, in any lan
 - Headings are written in sentence case: only the first word and proper names are capitalized. "One purpose per function", not "One Purpose Per Function".
 
 **Why:** a capital marks where a sentence or a name begins, and nothing else. Used anywhere else, it makes the reader stop where the text doesn't.
-**From:** the same style guides; The Chicago Manual of Style also keeps a colon followed by lowercase within a sentence.
+**From:** style guides such as *The Chicago Manual of Style*, which also keeps a colon followed by lowercase within a sentence, and the Google developer documentation style guide, which writes headings in sentence case.
 
 ## Labels
 
@@ -24,7 +24,7 @@ Rules for the prose in documentation, READMEs, comments and messages, in any lan
 
 - No comma before the "and" or "or" that ends a list: "versions, dates and code", not "versions, dates, and code".
 - No comma before an "and" or "or" that joins two sentences, however long they are.
-- Where the subject of the second sentence could be read as part of the first, don't join them with "and": "The compiler checks the module and the linker joins the objects" first reads as "checks the module and the linker". Write two sentences, or a word that says how they relate:
+- Where the subject of the second sentence could be read as part of the first, don't join them with "and": "The compiler checks the module and the linker joins the objects" first reads as "checks the module and the linker". Write two sentences or a word that says how they relate:
   - no relation: "The compiler checks the module. The linker joins the objects."
   - a sequence: "The compiler checks the module, then the linker joins the objects."
   - a dependency: "The linker joins the objects once the compiler has checked the module."
@@ -43,5 +43,5 @@ Rules for the prose in documentation, READMEs, comments and messages, in any lan
 - In a list or comparison of numbers, write them all as numerals if any of them is a numeral: "3, 8 and 12 files", not "three, eight and 12 files".
 - Don't start a sentence with a numeral; rewrite it or spell the number out.
 
-**Why:** small numbers read better as words, and numbers that carry a unit or a value are easier to scan as digits. A fixed rule keeps every document in the same style.
+**Why:** small numbers read better as words; numbers that carry a unit or a value are easier to scan as digits. A fixed rule keeps every document in the same style.
 **From:** style guides such as *The Chicago Manual of Style* and the Google developer documentation style guide, which draw the line elsewhere (Chicago spells out up to one hundred, Google up to nine).
