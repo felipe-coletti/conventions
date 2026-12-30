@@ -38,7 +38,7 @@ Commits follow [Conventional Commits](https://www.conventionalcommits.org/en/v1.
 
 ## Breaking changes
 
-Add `!` after the type or scope, and describe it in the footer:
+Add `!` after the type or scope and describe it in the footer:
 
 ```
 feat(api)!: remove v1 endpoints

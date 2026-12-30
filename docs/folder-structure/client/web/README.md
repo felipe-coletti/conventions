@@ -1,4 +1,4 @@
-# Web Client Folder Structure
+# Web client folder structure
 
 ## Basic
 
@@ -45,9 +45,9 @@ main-folder/
 
 ## Advanced
 
-For larger projects with multiple components, pages, styles, and scripts, where grouping source files by responsibility improves organization and maintainability.
+For larger projects with multiple components, pages, styles and scripts, where grouping source files by responsibility improves organization and maintainability.
 
-This structure is particularly suitable for projects that use a build process to bundle, transform, or optimize source files for production.
+This structure is particularly suitable for projects that use a build process to bundle, transform or optimize source files for production.
 
 ```
 main-folder/

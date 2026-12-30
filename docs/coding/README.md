@@ -1,10 +1,10 @@
 # Coding
 
-Rules for writing code, in any language. Each rule says why, and where it comes from: [clean code](#sources), [clean architecture](#sources), the philosophies of [Unix, Python, Go](#sources) and [poka-yoke](#sources). Rules of a single language belong to that language's project.
+Rules for writing code, in any language. Each rule says why and where it comes from: [clean code](#sources), [clean architecture](#sources), the philosophies of [Unix, Python, Go](#sources) and [poka-yoke](#sources). Rules of a single language belong to that language's project.
 
 ## Judged by its results
 
-- Code is written for humans and machines: people must be able to read it, and tools must be able to check it.
+- Code is written for humans and machines: people must be able to read it; tools must be able to check it.
 - The method must be legal and ethical: licenses respected, no code taken where it may not be. Within that, it doesn't matter whether the author is of flesh and blood or of metal and silicon.
 - Past the method, what matters is the quality of the result.
 
@@ -24,10 +24,10 @@ Rules for writing code, in any language. Each rule says why, and where it comes 
 
 - A function does what its name says, all of it and nothing else. `age` uses `daysBetween`, because the difference between two dates is a purpose of its own.
 - Size alone is no reason to split. A long function is fine while all of it serves its one purpose.
-- When the honest name of a function would need an "and", or would cover something else too, a new function is emerging: give that part its own name.
+- When the honest name of a function would need an "and" or would cover something else too, a new function is emerging: give that part its own name.
 - The same holds for modules: each does one thing well. Programs and whole systems follow [One purpose per system](#one-purpose-per-system).
 
-**Why:** a function with one purpose can be named, tested and reused on its own, and reading its name is enough to know what it does.
+**Why:** a function with one purpose can be named, tested and reused on its own. Reading its name is enough to know what it does.
 **From:** clean code, Unix.
 
 ## One purpose per system
@@ -42,11 +42,11 @@ Rules for writing code, in any language. Each rule says why, and where it comes 
 ## Explicit over implicit
 
 - Dependencies come in as parameters, not from globals or hidden state.
-- Errors are handled where they happen, or passed on visibly. Errors never pass silently.
+- Errors are handled where they happen or passed on visibly. Errors never pass silently.
 - On the web, an invalid value, such as an unknown attribute option, falls back to its default without a console message, so the page keeps working and the console stays clean. A real failure, such as a request that fails, is shown in the interface.
 - No magic: what a piece of code does can be read from the code.
 
-**Why:** what is hidden is forgotten, and what is forgotten breaks.
+**Why:** what is hidden is forgotten; what is forgotten breaks.
 **From:** the Zen of Python, Go.
 
 ## Simple before clever
@@ -70,7 +70,7 @@ Rules for writing code, in any language. Each rule says why, and where it comes 
 
 - Prefer the standard library, then the project's own code, then a dependency.
 - If you want something done well, do it yourself: a small part written for the project beats a large library used for one function.
-- A dependency that stays must be verifiable: it brings no dependencies of its own, it is pinned to an exact version and hash, it is small enough to read, and the commit that added it says why.
+- A dependency that stays must be verifiable: it brings no dependencies of its own, it is pinned to an exact version and hash, it is small enough to read and the commit that added it says why.
 - A project may itself be a package or a library. Being one is not a dependency: the rules above apply to what it uses, not to how it is distributed. They matter even more then, since every dependency of a package goes into the code of whoever uses it.
 
 **Why:** every dependency is code written elsewhere that must still be trusted. Fewer of them means less to trust, and nothing that breaks or disappears on its own.
@@ -80,9 +80,9 @@ Rules for writing code, in any language. Each rule says why, and where it comes 
 
 - A project does each thing in one place. Two functions that do the same thing don't live side by side, whether both are the project's own or one comes from a dependency.
 - When the project's own code and a dependency overlap, one of them goes: the project keeps its own and drops the dependency, or keeps the dependency and deletes its own.
-- Copying code from a dependency into the project follows the same rule: once it is copied, it is the project's own, and the dependency goes.
+- Copying code from a dependency into the project follows the same rule: once it is copied, it is the project's own and the dependency goes.
 
-**Why:** two ways of doing the same thing drift apart. A fix reaches one and not the other, and whoever reads the code must find out which one is used where, and why.
+**Why:** two ways of doing the same thing drift apart. A fix reaches one and not the other. Whoever reads the code must find out which one is used where, and why.
 **From:** the author's practice; "don't repeat yourself", from *The Pragmatic Programmer*; the Zen of Python's "there should be one obvious way to do it".
 
 ## Deterministic behavior
@@ -106,7 +106,7 @@ Rules for writing code, in any language. Each rule says why, and where it comes 
   - Source files: their language's convention. On the web, a component's file takes the name of its element: `<example-post-card>` lives in `example-post-card.js`.
 - Where a language has its own convention for code, such as Python's `snake_case`, it wins.
 
-**Why:** a good name is documentation that never goes out of date, and a consistent case tells what kind of thing a name is before reading it.
+**Why:** a good name is documentation that never goes out of date. A consistent case tells what kind of thing a name is before reading it.
 **From:** clean code.
 
 ## Attribute order
@@ -127,7 +127,7 @@ Form fields (`input`, `select`, `textarea`, `button`) list their attributes from
 <input type="email" id="email-input" class="input" name="email" autocomplete="email" required>
 ```
 
-**Why:** the type comes first so a field is identified before it is configured, and a fixed order shows a missing attribute at a glance, such as a `name` without which the field is left out of the form's data.
+**Why:** the type comes first so a field is identified before it is configured. A fixed order shows a missing attribute at a glance, such as a `name` without which the field is left out of the form's data.
 **From:** the projects' own practice; the Code Guide by Mark Otto also fixes an order, starting from `class`.
 
 ## Comments
