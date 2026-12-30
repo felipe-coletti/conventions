@@ -35,6 +35,7 @@ Rules for the prose in documentation, READMEs, comments and messages, in any lan
 ## Numbers
 
 - Spell out whole numbers from zero to ten; write 11 and above as numerals.
+- A count of things is not a unit: "four threads", "two tasks".
 - Always write as numerals:
   - a number with a unit: `5 MB`, `3 s`, `2 GHz`;
   - an amount of time: `3 minutes`, `2 days`;
@@ -43,4 +44,4 @@ Rules for the prose in documentation, READMEs, comments and messages, in any lan
 - Don't start a sentence with a numeral; rewrite it or spell the number out.
 
 **Why:** small numbers read better as words, and numbers that carry a unit or a value are easier to scan as digits. A fixed rule keeps every document in the same style.
-**From:** style guides such as *The Chicago Manual of Style* and the Google developer documentation style guide.
+**From:** style guides such as *The Chicago Manual of Style* and the Google developer documentation style guide, which draw the line elsewhere (Chicago spells out up to one hundred, Google up to nine).
