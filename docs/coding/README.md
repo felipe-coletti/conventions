@@ -25,10 +25,19 @@ Rules for writing code, in any language. Each rule says why, and where it comes 
 - A function does what its name says, all of it and nothing else. `age` uses `daysBetween`, because the difference between two dates is a purpose of its own.
 - Size alone is no reason to split. A long function is fine while all of it serves its one purpose.
 - When the honest name of a function would need an "and", or would cover something else too, a new function is emerging: give that part its own name.
-- The same holds for modules and programs: each does one thing well, and they talk through simple, plain formats.
+- The same holds for modules: each does one thing well. Programs and whole systems follow [One purpose per system](#one-purpose-per-system).
 
 **Why:** a function with one purpose can be named, tested and reused on its own, and reading its name is enough to know what it does.
 **From:** clean code, Unix.
+
+## One purpose per system
+
+- A system (a program, a service, a site, a repository) serves one domain. What is not directly related to that domain lives in a system of its own, even when an existing one could host it more easily.
+- A system is split when its parts change for different reasons or serve different people.
+- Systems talk through simple, plain formats and links. One never reaches into another's internals.
+
+**Why:** a system with one domain can be understood, changed and retired as a whole. One that grows unrelated parts can't be touched without risk to all of them.
+**From:** Unix, "do one thing and do it well"; the single responsibility principle, from clean architecture.
 
 ## Explicit over implicit
 
