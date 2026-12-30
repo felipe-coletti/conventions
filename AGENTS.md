@@ -10,6 +10,7 @@ Read only what the task needs:
 - **Code:** [docs/coding](docs/coding)
 - **Environment variables:** [docs/environment](docs/environment)
 - **Folders and files:** [docs/folder-structure](docs/folder-structure)
+- **Writing:** [docs/writing](docs/writing)
 - **New projects:** follow the templates found in the `templates` directories.
 
 ## Invariants

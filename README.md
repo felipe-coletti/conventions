@@ -12,3 +12,4 @@ Fork it and adapt it to your needs: the rules say why they exist, so it is clear
 | [Commits](docs/commits)                   | Commit message format (Conventional Commits)      |
 | [Environment](docs/environment)           | Environment variables and the `.env.example` file |
 | [Folder Structure](docs/folder-structure) | Folder and file layout                            |
+| [Writing](docs/writing)                   | Numbers, capitals and other rules for prose       |

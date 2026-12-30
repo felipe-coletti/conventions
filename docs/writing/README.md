@@ -1,0 +1,25 @@
+# Writing
+
+Rules for the prose in documentation, READMEs, comments and messages, in any language the repository uses.
+
+## Numbers
+
+- Spell out whole numbers from zero to ten; write 11 and above as numerals.
+- Always write as numerals:
+  - a number with a unit: `5 MB`, `3 s`, `2 GHz`;
+  - an amount of time: `3 minutes`, `2 days`;
+  - versions, percentages, dates and anything that is code: `0.6.0`, `40%`, `2026-12-29`, `port 8080`.
+- In a list or comparison of numbers, write them all as numerals if any of them is a numeral: "3, 8 and 12 files", not "three, eight and 12 files".
+- Don't start a sentence with a numeral; rewrite it or spell the number out.
+
+**Why:** small numbers read better as words, and numbers that carry a unit or a value are easier to scan as digits. A fixed rule keeps every document in the same style.
+**From:** style guides such as *The Chicago Manual of Style* and the Google developer documentation style guide.
+
+## Capitals
+
+- Capitalize the first word of a sentence, proper names, and the first word after a full stop, a question mark or an exclamation mark.
+- Don't capitalize after a mark that joins parts of the same sentence: a colon, a comma, a semicolon or a dash. "The build failed: the test timed out", not "The build failed: The test timed out".
+- Headings are written in sentence case: only the first word and proper names are capitalized. "One purpose per function", not "One Purpose Per Function".
+
+**Why:** a capital marks where a sentence or a name begins, and nothing else. Used anywhere else, it makes the reader stop where the text doesn't.
+**From**: the same style guides; The Chicago Manual of Style also keeps a colon followed by lowercase within a sentence.
