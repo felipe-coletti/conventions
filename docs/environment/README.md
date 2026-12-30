@@ -1,6 +1,8 @@
 # Environment
 
-Every project that reads environment variables ships a `.env.example` at its root. The real `.env` is never committed.
+Every project that is configured through environment variables to run (an application, a service, a site with a backend) ships a `.env.example` at its root. The real `.env` is never committed.
+
+A tool that reads environment variables only as optional switches, each with a working default (a compiler, a command-line tool), ships no `.env.example`: nobody fills in a `.env` to run it, so the file would only repeat its documentation and drift from it. Its variables are documented next to its flags, where its users look for its options (its `--help` or its docs). They share the tool's name as their prefix (`MYTOOL_TARGET`).
 
 ## Rules
 
@@ -33,7 +35,7 @@ DB_SSLMODE=disable
 API_KEY=your_api_key_here
 ```
 
-## Variable Reference
+## Variable reference
 
 | Variable                  | Description                                     |
 | ------------------------- | ----------------------------------------------- |
