@@ -14,9 +14,13 @@ Rules for the prose in documentation, READMEs, comments and messages, in any lan
 ## Commas
 
 - No comma before the "and" or "or" that ends a list: "versions, dates and code", not "versions, dates, and code".
-- No comma before an "and" or "or" that joins two sentences, however long they are. It stays only where the reader must pause, as for emphasis: "I took it, and ate it."
+- No comma before an "and" or "or" that joins two sentences, however long they are.
+- Where the subject of the second sentence could be read as part of the first, don't join them with "and": "The compiler checks the module and the linker joins the objects" first reads as "checks the module and the linker". Write two sentences, or a word that says how they relate:
+  - no relation: "The compiler checks the module. The linker joins the objects."
+  - a sequence: "The compiler checks the module, then the linker joins the objects."
+  - a dependency: "The linker joins the objects once the compiler has checked the module."
 
-**Why:** "and" already joins; a comma before it is a pause. Where the text doesn't mean to pause, the comma only slows the reading.
+**Why:** "and" already joins; a comma before it is a pause. Where the text doesn't mean to pause, the comma only slows the reading. A sentence that the reader must read twice is not saved by a comma: it is written again.
 **From:** the author's practice.
 
 ## Numbers
