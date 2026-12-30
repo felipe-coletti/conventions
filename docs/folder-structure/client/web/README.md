@@ -61,8 +61,9 @@ main-folder/
 │   │   │   └── ...
 │   │   └── ...
 │   ├── components/
-│   │   ├── component.js
-│   │   ├── another-component.js
+│   │   ├── button/ # One folder per component
+│   │   │   ├── example-button.js # Named after its element, <example-button>
+│   │   │   └── example-button.styles.js
 │   │   └── ...
 │   ├── pages/
 │   │   ├── another-page.html
