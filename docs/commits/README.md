@@ -46,6 +46,19 @@ feat(api)!: remove v1 endpoints
 BREAKING CHANGE: clients must migrate to /v2.
 ```
 
+## Pull requests
+
+The title of a pull request follows the format of a commit message, since the merge commit takes it.
+
+- **One commit:** its message is the title.
+- **Several commits:** the title sums them up, with the type of the change that matters most to whoever uses the project. A breaking change keeps its `!`.
+- **The merge commit:** its message is the title, followed by the number of the pull request, instead of the default "Merge pull request #n from …".
+
+```
+ci: give up on a stalled apt mirror instead of waiting out the job (#45)
+docs: follow the writing rules (#44)
+```
+
 ## Examples
 
 ```
