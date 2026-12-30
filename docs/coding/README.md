@@ -1,6 +1,6 @@
 # Coding
 
-Rules for writing code, in any language. Each rule says why, and where it comes from: [clean code](#sources), [clean architecture](#sources), the philosophies of [Unix, Python and Go](#sources), and [poka-yoke](#sources). Rules of a single language belong to that language's project.
+Rules for writing code, in any language. Each rule says why, and where it comes from: [clean code](#sources), [clean architecture](#sources), the philosophies of [Unix, Python, Go](#sources) and [poka-yoke](#sources). Rules of a single language belong to that language's project.
 
 ## Judged by its results
 
