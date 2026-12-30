@@ -9,7 +9,7 @@ Rules for the prose in documentation, READMEs, comments and messages, in any lan
 - Headings are written in sentence case: only the first word and proper names are capitalized. "One purpose per function", not "One Purpose Per Function".
 
 **Why:** a capital marks where a sentence or a name begins, and nothing else. Used anywhere else, it makes the reader stop where the text doesn't.
-**From**: the same style guides; The Chicago Manual of Style also keeps a colon followed by lowercase within a sentence.
+**From:** the same style guides; The Chicago Manual of Style also keeps a colon followed by lowercase within a sentence.
 
 ## Commas
 
