@@ -12,6 +12,14 @@ Rules for the prose in documentation, READMEs, comments and messages, in any lan
 **Why:** a capital marks where a sentence or a name begins, and nothing else. Used anywhere else, it makes the reader stop where the text doesn't.
 **From:** the same style guides; The Chicago Manual of Style also keeps a colon followed by lowercase within a sentence.
 
+## Labels
+
+- A paragraph or an item that opens with a label in bold keeps the colon inside the bold; the text after it starts in lowercase: "**Why:** a capital marks…", not "**Why**: A capital marks…".
+- Bold that stresses a word inside a sentence is not a label: the colon after it belongs to the sentence ("types are **nominal**: two types…").
+
+**Why:** the label and its colon are one mark that opens the paragraph; the text after it goes on as one sentence. Bold that ends before the colon reads as a stressed word.
+**From:** the author's practice.
+
 ## Commas
 
 - No comma before the "and" or "or" that ends a list: "versions, dates and code", not "versions, dates, and code".
