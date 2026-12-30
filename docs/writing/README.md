@@ -2,6 +2,23 @@
 
 Rules for the prose in documentation, READMEs, comments and messages, in any language the repository uses.
 
+## Capitals
+
+- Capitalize the first word of a sentence, proper names, and the first word after a full stop, a question mark or an exclamation mark.
+- Don't capitalize after a mark that joins parts of the same sentence: a colon, a comma, a semicolon or a dash. "The build failed: the test timed out", not "The build failed: The test timed out".
+- Headings are written in sentence case: only the first word and proper names are capitalized. "One purpose per function", not "One Purpose Per Function".
+
+**Why:** a capital marks where a sentence or a name begins, and nothing else. Used anywhere else, it makes the reader stop where the text doesn't.
+**From**: the same style guides; The Chicago Manual of Style also keeps a colon followed by lowercase within a sentence.
+
+## Commas
+
+- No comma before the "and" or "or" that ends a list: "versions, dates and code", not "versions, dates, and code".
+- No comma before an "and" or "or" that joins two sentences, however long they are. It stays only where the reader must pause, as for emphasis: "I took it, and ate it."
+
+**Why:** "and" already joins; a comma before it is a pause. Where the text doesn't mean to pause, the comma only slows the reading.
+**From:** the author's practice.
+
 ## Numbers
 
 - Spell out whole numbers from zero to ten; write 11 and above as numerals.
@@ -14,12 +31,3 @@ Rules for the prose in documentation, READMEs, comments and messages, in any lan
 
 **Why:** small numbers read better as words, and numbers that carry a unit or a value are easier to scan as digits. A fixed rule keeps every document in the same style.
 **From:** style guides such as *The Chicago Manual of Style* and the Google developer documentation style guide.
-
-## Capitals
-
-- Capitalize the first word of a sentence, proper names, and the first word after a full stop, a question mark or an exclamation mark.
-- Don't capitalize after a mark that joins parts of the same sentence: a colon, a comma, a semicolon or a dash. "The build failed: the test timed out", not "The build failed: The test timed out".
-- Headings are written in sentence case: only the first word and proper names are capitalized. "One purpose per function", not "One Purpose Per Function".
-
-**Why:** a capital marks where a sentence or a name begins, and nothing else. Used anywhere else, it makes the reader stop where the text doesn't.
-**From**: the same style guides; The Chicago Manual of Style also keeps a colon followed by lowercase within a sentence.
