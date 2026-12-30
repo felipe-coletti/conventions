@@ -4,7 +4,8 @@ Rules for the prose in documentation, READMEs, comments and messages, in any lan
 
 ## Capitals
 
-- Capitalize the first word of a sentence, proper names, and the first word after a full stop, a question mark or an exclamation mark.
+- Capitalize the first word of a sentence and proper names.
+- A proper name keeps the spelling its owner gives it (macOS, GitHub, *The Chicago Manual of Style*); code keeps its own (`math.sqrt`), in a heading too.
 - Don't capitalize after a mark that joins parts of the same sentence: a colon, a comma, a semicolon or a dash. "The build failed: the test timed out", not "The build failed: The test timed out".
 - Headings are written in sentence case: only the first word and proper names are capitalized. "One purpose per function", not "One Purpose Per Function".
 
