@@ -26,5 +26,6 @@ Read only what the task needs:
 - **Honest boundaries:** never claim more than the code guarantees, in docs or messages. Say what was not checked.
 - **Files:** end every text file with a newline. Never commit `.env` or other secrets.
 - **Pull requests:** agents never open, close, approve or merge a pull request. They push to a branch and say it is ready for review.
+- **Merge titles:** when a branch is ready to merge, agents suggest the title of its pull request and the message of its merge commit, as [docs/commits](docs/commits#pull-requests) describes.
 
 Keep this file short and stable: no `file:line` references, no lists that go out of date.
