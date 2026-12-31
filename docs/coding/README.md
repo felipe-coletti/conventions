@@ -166,3 +166,5 @@ Form fields (`input`, `select`, `textarea`, `button`) list their attributes from
 - Rob Pike, *Go Proverbs* (2015).
 - Shigeo Shingo, poka-yoke, from the Toyota Production System.
 - Mark Otto, *Code Guide* (codeguide.co), on the order of HTML attributes.
+- Andrew Hunt and David Thomas, *The Pragmatic Programmer* (1999).
+- John Kindervag, zero trust, at Forrester Research (2010); NIST SP 800-207, *Zero Trust Architecture* (2020).
