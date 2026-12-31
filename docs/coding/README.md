@@ -80,7 +80,10 @@ Rules for writing code, in any language. Each rule says why and where it comes f
 
 - Prefer the standard library, then the project's own code, then a dependency.
 - If you want something done well, do it yourself: a small part written for the project beats a large library used for one function.
-- A dependency that stays must be verifiable: it brings no dependencies of its own, it is pinned to an exact version and hash, it is small enough to read and the commit that added it says why.
+- A dependency that stays is pinned to an exact version and hash. The commit that added it says why.
+- A library taken for one function must also be small enough to read and bring no dependencies of its own.
+- The platform of a project, such as the engine of a game, the program a plugin extends or the actions of its CI, can't be that small: it is what the project is built on. It is still chosen once and kept to one, as [One implementation per purpose](#one-implementation-per-purpose) says.
+- What only builds or checks the code, such as a packager or a linter, stays out of what the code runs on.
 - A project may itself be a package or a library. Being one is not a dependency: the rules above apply to what it uses, not to how it is distributed. They matter even more then, since every dependency of a package goes into the code of whoever uses it.
 
 **Why:** every dependency is code written elsewhere that must still be trusted. Fewer of them means less to trust, and nothing that breaks or disappears on its own.
