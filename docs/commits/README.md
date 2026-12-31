@@ -16,7 +16,7 @@ Commits follow [Conventional Commits](https://www.conventionalcommits.org/en/v1.
 ```
 
 - `type` is required. `scope` is optional.
-- `description` is lowercase, imperative ("add", not "added") and has no trailing period.
+- `description` starts in lowercase, is imperative ("add", not "added") and has no trailing period. Proper names and acronyms keep their spelling, as [Writing](../writing#capitals) says: "publish to PyPI", "add the Koji lexer".
 - `body` explains what changed and why, when it is not obvious.
 - `footer` holds `BREAKING CHANGE:` notes and issue references.
 
