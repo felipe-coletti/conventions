@@ -61,7 +61,7 @@ Rules for writing code, in any language. Each rule says why and where it comes f
 
 ## Simple before clever
 
-- There is one obvious way to do each thing.
+- There is one obvious way to do each thing, as [One implementation per purpose](#one-implementation-per-purpose) says.
 - Boring, readable code beats elegant, opaque code.
 - Abstract when the repetition is there, not before.
 
