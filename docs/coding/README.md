@@ -43,7 +43,7 @@ Rules for writing code, in any language. Each rule says why and where it comes f
 
 - Dependencies come in as parameters, not from globals or hidden state.
 - Errors are handled where they happen or passed on visibly. Errors never pass silently.
-- On the web, an invalid value, such as an unknown attribute option, falls back to its default without a console message, so the page keeps working and the console stays clean. A real failure, such as a request that fails, is shown in the interface.
+- On the web, an invalid value, such as an unknown attribute option, falls back to its default without a console message, so the page keeps working and the console stays clean. This is how HTML itself treats an attribute it doesn't know: the markup is the author's input, not an error of the program. A real failure, such as a request that fails, is shown in the interface.
 - No magic: what a piece of code does can be read from the code.
 
 **Why:** what is hidden is forgotten; what is forgotten breaks.
