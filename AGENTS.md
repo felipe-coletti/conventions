@@ -27,6 +27,6 @@ Read only what the task needs:
 - **Files:** end every text file with a newline. Never commit `.env` or other secrets.
 - **Pull requests:** agents never open, close, approve or merge a pull request. They push to a branch and say it is ready for review.
 - **Merge titles:** when a branch is ready to merge, agents suggest the title of its pull request and the message of its merge commit, as [docs/commits](docs/commits#pull-requests) describes.
-- **Projects of others:** a contribution follows the project's own guidelines first, then these conventions. Agents don't add themselves to its commits as co-authors; where the project asks how a contribution was made, the pull request says it, and where it refuses contributions made with AI, agents don't make them.
+- **Projects of others:** a contribution follows the project's own guidelines first, then these conventions. Agents don't add themselves to its commits as co-authors; where the project asks how a contribution was made, the pull request says it. Where it refuses contributions made with AI, agents don't make them.
 
 Keep this file short and stable: no `file:line` references, no lists that go out of date.
