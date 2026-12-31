@@ -49,6 +49,16 @@ Rules for writing code, in any language. Each rule says why and where it comes f
 **Why:** what is hidden is forgotten; what is forgotten breaks.
 **From:** the Zen of Python, Go.
 
+## Success is shown once it happened
+
+- The interface shows that something worked only after the system confirms it: the request answered, the file written, the payment approved.
+- While it waits, the interface says so: a pending state and the control disabled, so the action isn't sent twice.
+- A failure is shown as clearly as a success and what the user entered is kept, so they can try again.
+- The same holds outside interfaces: a command, a log line or a message reports what was done, not what was attempted.
+
+**Why:** an optimistic success that later fails tells the user something false and they may act on it. A short wait costs less than a false answer.
+**From:** the author's practice, against optimistic interfaces.
+
 ## Simple before clever
 
 - There is one obvious way to do each thing.
