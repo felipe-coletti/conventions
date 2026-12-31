@@ -76,6 +76,15 @@ Rules for writing code, in any language. Each rule says why and where it comes f
 **Why:** every dependency is code written elsewhere that must still be trusted. Fewer of them means less to trust, and nothing that breaks or disappears on its own.
 **From:** the author's practice; Go's "a little copying is better than a little dependency".
 
+## Trust nothing by its location
+
+- A request isn't trusted for where it comes from: the same machine, the internal network or another system of the project. Each one proves who sent it and is checked for what it may do.
+- Each part gets only the access its purpose needs: a key for one service, a role for one task, a token that expires.
+- Data from another system is input, even when that system is the project's own: it is validated where it enters, as [Make the wrong thing impossible](#make-the-wrong-thing-impossible) says.
+
+**Why:** a network trusted as a whole falls as a whole once one part of it falls. Checking every request limits the damage to what that one part could do.
+**From:** zero trust, from John Kindervag at Forrester and NIST SP 800-207.
+
 ## One implementation per purpose
 
 - A project does each thing in one place. Two functions that do the same thing don't live side by side, whether both are the project's own or one comes from a dependency.
