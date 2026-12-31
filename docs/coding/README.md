@@ -57,7 +57,7 @@ Rules for writing code, in any language. Each rule says why and where it comes f
 - The same holds outside interfaces: a command, a log line or a message reports what was done, not what was attempted.
 
 **Why:** an optimistic success that later fails tells the user something false and they may act on it. A short wait costs less than a false answer.
-**From:** the author's practice, against optimistic interfaces.
+**From:** pessimistic updates, as opposed to optimistic UI.
 
 ## Simple before clever
 
