@@ -16,7 +16,7 @@ Commits follow [Conventional Commits](https://www.conventionalcommits.org/en/v1.
 ```
 
 - `type` is required. `scope` is optional.
-- `description` is lowercase, imperative ("add", not "added") and has no trailing period.
+- `description` starts in lowercase, is imperative ("add", not "added") and has no trailing period. Proper names and acronyms keep their spelling, as [Writing](../writing#capitals) says: "publish to PyPI", "add the Koji lexer".
 - `body` explains what changed and why, when it is not obvious.
 - `footer` holds `BREAKING CHANGE:` notes and issue references.
 
@@ -48,7 +48,12 @@ BREAKING CHANGE: clients must migrate to /v2.
 
 ## Authorship
 
-- The author of a commit is the person responsible for the repository, with the name and e-mail that person uses in its history. Agents commit with that identity (`git commit --author`) and never with a name of their own, a generic one or one configured for the agent.
+- The author of a commit is the person responsible for the repository, with the name and e-mail that person uses in its history. Agents commit with that identity as both author and committer and never with a name of their own, a generic one or one configured for the agent. `--author` alone is not enough: it leaves the committer configured for the agent.
+
+  ```
+  git -c user.name="<name>" -c user.email="<e-mail>" commit -m "<message>"
+  ```
+
 - When the history doesn't show that identity, agents ask for it instead of making one up.
 - Agents don't add themselves as co-authors (`Co-authored-by:`) or sign commits in their own name, in any repository. Where a project asks how a contribution was made, the pull request says it.
 

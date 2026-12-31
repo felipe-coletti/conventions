@@ -1,6 +1,6 @@
 # Coding
 
-Rules for writing code, in any language. Each rule says why and where it comes from: [clean code](#sources), [clean architecture](#sources), the philosophies of [Unix, Python, Go](#sources) and [poka-yoke](#sources). Rules of a single language belong to that language's project.
+Rules for writing code, in any language. Each rule says why and where it comes from; the works it draws on are listed in [Sources](#sources). Rules of a single language belong to that language's project.
 
 ## Judged by its results
 
@@ -43,7 +43,7 @@ Rules for writing code, in any language. Each rule says why and where it comes f
 
 - Dependencies come in as parameters, not from globals or hidden state.
 - Errors are handled where they happen or passed on visibly. Errors never pass silently.
-- On the web, an invalid value, such as an unknown attribute option, falls back to its default without a console message, so the page keeps working and the console stays clean. A real failure, such as a request that fails, is shown in the interface.
+- On the web, an invalid value, such as an unknown attribute option, falls back to its default without a console message, so the page keeps working and the console stays clean. This is how HTML itself treats an attribute it doesn't know: the markup is the author's input, not an error of the program. A real failure, such as a request that fails, is shown in the interface.
 - No magic: what a piece of code does can be read from the code.
 
 **Why:** what is hidden is forgotten; what is forgotten breaks.
@@ -61,7 +61,7 @@ Rules for writing code, in any language. Each rule says why and where it comes f
 
 ## Simple before clever
 
-- There is one obvious way to do each thing.
+- There is one obvious way to do each thing, as [One implementation per purpose](#one-implementation-per-purpose) says.
 - Boring, readable code beats elegant, opaque code.
 - Abstract when the repetition is there, not before.
 
@@ -80,7 +80,10 @@ Rules for writing code, in any language. Each rule says why and where it comes f
 
 - Prefer the standard library, then the project's own code, then a dependency.
 - If you want something done well, do it yourself: a small part written for the project beats a large library used for one function.
-- A dependency that stays must be verifiable: it brings no dependencies of its own, it is pinned to an exact version and hash, it is small enough to read and the commit that added it says why.
+- A dependency that stays is pinned to an exact version and hash. The commit that added it says why.
+- A library taken for one function must also be small enough to read and bring no dependencies of its own.
+- The platform of a project, such as the engine of a game, the program a plugin extends or the actions of its CI, can't be that small: it is what the project is built on. It is still chosen once and kept to one, as [One implementation per purpose](#one-implementation-per-purpose) says.
+- What only builds or checks the code, such as a packager or a linter, stays out of what the code runs on.
 - A project may itself be a package or a library. Being one is not a dependency: the rules above apply to what it uses, not to how it is distributed. They matter even more then, since every dependency of a package goes into the code of whoever uses it.
 
 **Why:** every dependency is code written elsewhere that must still be trusted. Fewer of them means less to trust, and nothing that breaks or disappears on its own.
